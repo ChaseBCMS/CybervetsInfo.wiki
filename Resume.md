@@ -6,21 +6,21 @@ Pursuing an internship through skillbridge to gain knowledge and experience in t
 
 Skills
 
-Leadership Critical Thinking
+* Leadership * Critical Thinking
 
-Verbal Communication
-mySQL -Novice
+* Verbal Communication
+* mySQL -Novice
 
-C++ -Novice
-Customer Service	
+* C++ -Novice
+* Customer Service	
 
-Attention to Detail
-Teamwork
+* Attention to Detail
+* Teamwork
 
-Time Management
-Python -Novice
+* Time Management
+* Python -Novice
 
-Computer Building
+* Computer Building
 
 Experience
 
