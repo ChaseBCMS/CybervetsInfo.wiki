@@ -1,1 +1,1 @@
-ePortfolio in work!
+The CyberVets program is a rotation at Center for Medicaid and Medicare Services (CMS) where service members engage in both authentic problem-based and “on the job” cybersecurity training, learning the skills required to protect our data and network. The program begins with a solid foundation in networking fundamentals and network security essentials; and then progresses into more advanced areas such as reverse engineering, threat management, policy, and compliance management.
