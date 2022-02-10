@@ -5,16 +5,22 @@ Resume
 Pursuing an internship through skillbridge to gain knowledge and experience in the cybersecurity industry to compliment my Bachelor of Science in Information Technology,
 
 Skills
+
 Leadership
 Critical Thinking
+
 Verbal Communication
 mySQL -Novice
+
 C++ -Novice
 Customer Service	
+
 Attention to Detail
 Teamwork
+
 Time Management
 Python -Novice
+
 Computer Building
 
 Experience
