@@ -6,8 +6,7 @@ Pursuing an internship through skillbridge to gain knowledge and experience in t
 
 Skills
 
-Leadership
-Critical Thinking
+Leadership Critical Thinking
 
 Verbal Communication
 mySQL -Novice
