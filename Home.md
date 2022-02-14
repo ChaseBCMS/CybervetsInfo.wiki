@@ -3,7 +3,7 @@ Welcome to the CybervetsInfo wiki!
 This is the start of the Cybervets skillbridge program where developing our skills in navigating a command line is just as important as developing our interpersonal skills and many other soft skills
 
 * [Daily Journal](https://github.com/ChaseBCMS/CybervetsInfo/projects/6)
-* [Escalate Challenges](https://github.com/users/ChaseBCMS/projects/1)
+* [Escalate Challenges](https://github.com/ChaseBCMS/CybervetsInfo/projects/2)
 * [Achievements](https://github.com/ChaseBCMS/CybervetsInfo/projects/3)
 * [Credentials](https://github.com/ChaseBCMS/CybervetsInfo/projects/4)
 * [Civilian Workplace Competencies](https://github.com/ChaseBCMS/CybervetsInfo/projects/5)
