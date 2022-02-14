@@ -9,3 +9,4 @@ This is the start of the Cybervets skillbridge program where developing our skil
 * [Civilian Workplace Competencies](https://github.com/ChaseBCMS/CybervetsInfo/projects/5)
 
 ![Dragonz](https://user-images.githubusercontent.com/98282432/153487184-70a4a091-46ce-460a-bf4b-476190aa8a9c.png)
+> Credit To [Arlene](https://github.com/apinste/CyberVets_ePortfolio) for images
