@@ -1,1 +1,1 @@
-LinkedIn(www.linkedin.com/in/chasebaumfalk)
+www.linkedin.com/in/chasebaumfalk 
